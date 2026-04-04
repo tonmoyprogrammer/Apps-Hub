@@ -1,0 +1,10 @@
+
+.active-link {
+    border-bottom: 2px dashed darkmagenta;
+    color: darkorchid; /* চাইলে কালারও পাল্টাতে পারো */
+    font-weight: bold;
+}
+.active-link2 {
+    color: darkorchid; /* চাইলে কালারও পাল্টাতে পারো */
+    font-weight: bold;
+}

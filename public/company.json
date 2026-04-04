@@ -1,0 +1,146 @@
+[
+  {
+    "id": 1,
+    "title": "VS Code Mobile",
+    "companyName": "Microsoft",
+    "image": "https://img.icons8.com/color/512/visual-studio-code-2019.png",
+    "description": "Visual Studio Code Mobile brings the world's most powerful and beloved code editor to your pocket. Designed specifically for developers who need to stay productive on the go, this mobile version retains the core essence of the desktop experience while optimizing for touch interfaces. It features an advanced IntelliSense engine that provides smart completions based on variable types, function definitions, and imported modules. With built-in Git support, you can commit, pull, and push code directly to GitHub or Azure DevOps from anywhere. The integrated terminal allows you to run scripts and debug applications in real-time. Whether you are quickly fixing a critical bug during your commute or reviewing a pull request at a café, VS Code Mobile ensures you have access to your entire development environment. It supports a vast array of programming languages including JavaScript, Python, C++, and more, with the ability to install essential extensions to customize your workflow. Experience seamless synchronization across all your devices, ensuring your settings and code snippets are always with you. It is not just a text editor; it is a full-fledged IDE reimagined for the modern, mobile developer.",
+    "size": 85,
+    "reviews": 12500,
+    "ratingAvg": 4.8,
+    "downloads": 1000000,
+    "ratings": [
+      { "name": "1 star", "count": 200 },
+      { "name": "2 star", "count": 300 },
+      { "name": "3 star", "count": 1000 },
+      { "name": "4 star", "count": 3000 },
+      { "name": "5 star", "count": 8000 }
+    ]
+  },
+  {
+    "id": 2,
+    "title": "GitHub Mobile",
+    "companyName": "GitHub",
+    "image": "https://img.icons8.com/fluent/512/github.png",
+    "description": "GitHub Mobile is the ultimate companion for developers, keeping you connected to your projects and your team no matter where you are. This app simplifies the complex workflows of software development into a streamlined mobile interface. Stay updated with a personalized notification feed that lets you filter through mentions, reviews, and assignments efficiently. The pull request management system allows you to review code changes, leave comments, and even merge PRs with a single tap. If you encounter an issue, you can create, track, and manage it directly within the app, ensuring that no task falls through the cracks. GitHub Mobile also makes it easy to explore new repositories and follow trending developers in the community. Security is a top priority, and the app includes features like two-factor authentication to keep your code safe. Whether you're a student working on your first project or a seasoned professional managing massive enterprise repositories, GitHub Mobile empowers you to take action on your work without being tied to a desk. It bridges the gap between thought and execution, allowing the collaborative spirit of open source to flourish anywhere in the world.",
+    "size": 42,
+    "reviews": 45000,
+    "ratingAvg": 4.7,
+    "downloads": 5000000,
+    "ratings": [
+      { "name": "1 star", "count": 500 },
+      { "name": "2 star", "count": 800 },
+      { "name": "3 star", "count": 4200 },
+      { "name": "4 star", "count": 12000 },
+      { "name": "5 star", "count": 27500 }
+    ]
+  },
+  {
+    "id": 3,
+    "title": "Slack",
+    "companyName": "Slack Technologies",
+    "image": "https://img.icons8.com/color/512/slack-new.png",
+    "description": "Slack is more than just a messaging app; it’s a digital headquarters where teams come together to collaborate, communicate, and innovate. By organizing conversations into channels, Slack ensures that everyone has access to the right information at the right time. Whether you’re working on a small project or part of a global corporation, Slack scales to meet your needs. The mobile app offers real-time messaging, file sharing, and voice/video calls, keeping you in sync with your colleagues even when you're away from your office. Integration is at the heart of Slack; you can connect it with tools like Google Drive, Trello, and Zoom to centralize your workflow. The powerful search functionality allows you to find past conversations and shared documents in seconds, making knowledge management effortless. With customizable notifications, you can focus on what matters most while muting the noise. Slack’s secure environment supports data encryption and enterprise-grade security, giving you peace of mind. Transform the way your team works by replacing endless email threads with efficient, transparent, and fun communication. It’s the place where work happens, fostering a culture of openness and productivity for teams of all sizes.",
+    "size": 68,
+    "reviews": 89000,
+    "ratingAvg": 4.5,
+    "downloads": 10000000,
+    "ratings": [
+      { "name": "1 star", "count": 1200 },
+      { "name": "2 star", "count": 2300 },
+      { "name": "3 star", "count": 9500 },
+      { "name": "4 star", "count": 21000 },
+      { "name": "5 star", "count": 55000 }
+    ]
+  },
+  {
+    "id": 4,
+    "title": "Duolingo",
+    "companyName": "Duolingo Inc.",
+    "image": "https://img.icons8.com/color/512/duolingo-logo.png",
+    "description": "Duolingo has revolutionized the way the world learns languages, making education accessible, free, and incredibly fun. Using a gamified approach, the app turns language learning into an addictive experience where you earn points, level up, and compete with friends. Each lesson is bite-sized, focusing on reading, writing, listening, and speaking skills through interactive exercises. The AI-driven curriculum adapts to your individual learning style, providing personalized feedback and extra practice where you need it most. With over 40 languages available, including Spanish, French, German, and even fictional ones like High Valyrian, there’s something for everyone. Duolingo’s methodology is scientifically proven to be effective, helping users gain functional fluency in a surprisingly short amount of time. The app’s charming mascot, Duo the Owl, keeps you motivated with daily reminders and streaks. Whether you’re preparing for a trip abroad, enhancing your career prospects, or simply challenging your brain, Duolingo makes every minute count. Join a global community of millions of learners and discover that mastering a new language doesn't have to be a chore. It is the world's most popular way to learn, proving that with just ten minutes a day, anyone can become a polyglot.",
+    "size": 35,
+    "reviews": 2100000,
+    "ratingAvg": 4.9,
+    "downloads": 500000000,
+    "ratings": [
+      { "name": "1 star", "count": 15000 },
+      { "name": "2 star", "count": 25000 },
+      { "name": "3 star", "count": 110000 },
+      { "name": "4 star", "count": 450000 },
+      { "name": "5 star", "count": 1500000 }
+    ]
+  },
+  {
+    "id": 5,
+    "title": "Spotify",
+    "companyName": "Spotify AB",
+    "image": "https://img.icons8.com/color/512/spotify--v1.png",
+    "description": "Spotify is the ultimate gateway to a universe of audio, offering millions of songs, podcasts, and audiobooks at your fingertips. It has completely transformed the music industry by providing a personalized listening experience that adapts to your mood and taste. With features like 'Discover Weekly' and 'Daily Mixes,' Spotify uses advanced algorithms to introduce you to your next favorite artist. The mobile app allows you to create and share playlists with friends, follow your favorite creators, and download music for offline listening. Beyond music, Spotify is a leading platform for podcasts, hosting everything from true crime and comedy to educational series and deep-dive interviews. The 'Spotify Connect' feature lets you seamlessly transition your audio from your phone to your smart speakers, car, or TV. For artists, it provides a powerful platform to reach global audiences and connect with fans. Whether you're working out, studying, or just relaxing, Spotify provides the perfect soundtrack for every moment of your life. High-quality audio streaming ensures that you hear every detail of the production. Dive into a world where audio knows no bounds and discover why Spotify remains the world's most popular audio streaming service.",
+    "size": 55,
+    "reviews": 28000000,
+    "ratingAvg": 4.6,
+    "downloads": 1000000000,
+    "ratings": [
+      { "name": "1 star", "count": 800000 },
+      { "name": "2 star", "count": 1200000 },
+      { "name": "3 star", "count": 3500000 },
+      { "name": "4 star", "count": 7500000 },
+      { "name": "5 star", "count": 15000000 }
+    ]
+  },
+  {
+    "id": 6,
+    "title": "Notion",
+    "companyName": "Notion Labs Inc.",
+    "image": "https://img.icons8.com/color/512/notion.png",
+    "description": "Notion is the all-in-one workspace that eliminates the need for multiple productivity tools by combining notes, tasks, databases, and wikis into a single, highly customizable platform. It is designed to be a 'LEGO kit' for your life and work, allowing you to build the exact system you need. Whether you're a student organizing a thesis, a freelancer managing clients, or a startup building a company wiki, Notion provides the flexibility to adapt. Its block-based architecture means you can easily move text, images, and complex tables around with a drag-and-drop interface. The mobile app ensures that your entire workspace is synced and accessible wherever you go. Collaborate with teammates in real-time, leave comments, and assign tasks to keep projects moving forward. Notion’s powerful database features allow you to create custom views like boards, calendars, and galleries, giving you unique perspectives on your data. With thousands of community-made templates, you never have to start from a blank page. It’s a tool that grows with you, helping you declutter your digital life and focus on what truly matters. Experience a new level of organization and clarity with a workspace that is as unique as you are.",
+    "size": 28,
+    "reviews": 32000,
+    "ratingAvg": 4.4,
+    "downloads": 10000000,
+    "ratings": [
+      { "name": "1 star", "count": 1000 },
+      { "name": "2 star", "count": 1500 },
+      { "name": "3 star", "count": 4500 },
+      { "name": "4 star", "count": 8000 },
+      { "name": "5 star", "count": 17000 }
+    ]
+  },
+  {
+    "id": 7,
+    "title": "Pinterest",
+    "companyName": "Pinterest Inc.",
+    "image": "https://img.icons8.com/color/512/pinterest--v1.png",
+    "description": "Pinterest is a visual discovery engine designed to help you find inspiration for every part of your life, from home decor and fashion to recipes and travel destinations. Unlike traditional social media, Pinterest focuses on the future—helping you plan your next project or dream. Users 'pin' images and videos to organized boards, creating a digital scrapbook of ideas. The app’s powerful recommendation engine learns your preferences and surfaces content that sparks your creativity. Whether you're planning a wedding, looking for a new workout routine, or seeking DIY craft ideas, Pinterest is a goldmine of visual information. It’s a place to explore without the pressure of likes or social validation. For creators and businesses, it serves as a massive platform to share products and tutorials with a highly engaged audience. The 'Lens' feature allows you to take a photo of something in the real world and find similar items online. Pinterest encourages you to step away from the screen and try something new, making it a unique bridge between digital inspiration and real-life action. Discover a world of possibilities and start building the life you love, one pin at a time. It’s your personal catalog of ideas that never stops growing.",
+    "size": 48,
+    "reviews": 9500000,
+    "ratingAvg": 4.8,
+    "downloads": 500000000,
+    "ratings": [
+      { "name": "1 star", "count": 120000 },
+      { "name": "2 star", "count": 180000 },
+      { "name": "3 star", "count": 700000 },
+      { "name": "4 star", "count": 2500000 },
+      { "name": "5 star", "count": 6000000 }
+    ]
+  },
+  {
+    "id": 8,
+    "title": "Zoom",
+    "companyName": "Zoom Video",
+    "image": "https://img.icons8.com/color/512/zoom.png",
+    "description": "Zoom has become the global standard for video communication, bridging distances and bringing people together for work, education, and social connection. Known for its exceptional reliability and ease of use, Zoom offers high-definition video and crystal-clear audio even in low-bandwidth environments. The mobile app allows you to join or host meetings from anywhere, with features like screen sharing, real-time chat, and virtual backgrounds. Whether it's a one-on-one catch-up, a classroom lecture, or a massive corporate webinar, Zoom scales effortlessly. Interactive features like breakout rooms, polls, and hand-raising ensure that meetings are engaging and productive. The app also includes a comprehensive phone system and team chat functionality, making it a versatile tool for modern business communication. Security remains a core focus, with end-to-end encryption and robust meeting controls to keep your conversations private. Zoom's integration with calendar apps like Google and Outlook makes scheduling a breeze. In a world where remote and hybrid work is the new norm, Zoom provides the essential infrastructure to stay connected and collaborative. It's not just a tool for meetings; it's a platform that enables human connection across the globe, ensuring that no matter where you are, you're only one click away from your team.",
+    "size": 62,
+    "reviews": 3500000,
+    "ratingAvg": 4.3,
+    "downloads": 500000000,
+    "ratings": [
+      { "name": "1 star", "count": 250000 },
+      { "name": "2 star", "count": 300000 },
+      { "name": "3 star", "count": 450000 },
+      { "name": "4 star", "count": 1000000 },
+      { "name": "5 star", "count": 1500000 }
+    ]
+  }
+]
