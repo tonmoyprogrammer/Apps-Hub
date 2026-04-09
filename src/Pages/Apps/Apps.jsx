@@ -42,7 +42,7 @@ const Apps = () => {
 
  <div className="mx-auto grid grid-cols-1 md:grid-cols-3 lg:grid-cols-4 gap-5 ">
     {
-        // চেক করছি ফিল্টার করা অ্যারেতে কোনো ডাটা আছে কি না
+        
         filteredData.length > 0 ? (
             filteredData.map(item => (
                 <SingleApps 
