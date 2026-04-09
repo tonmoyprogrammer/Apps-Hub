@@ -2,8 +2,8 @@ import React from 'react';
 import { Link } from 'react-router';
 import { FaRegStar } from 'react-icons/fa';
 import { PiDownloadSimpleBold } from "react-icons/pi";
-const SingleCompany = ({singleData}) => {
-    // console.log(singleData);
+const SingleApps = ({singleData}) => {
+  
     const {id,title,companyName,image,downloads,ratingAvg} = singleData;
     return (
         <Link to={`/details/${id}`}>
@@ -31,4 +31,4 @@ const SingleCompany = ({singleData}) => {
     );
 };
 
-export default SingleCompany;
+export default SingleApps;

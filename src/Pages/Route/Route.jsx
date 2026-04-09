@@ -4,22 +4,26 @@ import Root from '../../Root/Root/Root';
 import Home from '../Home/Home';
 import Apps from '../Apps/Apps';
 import Installation from '../Installation/Installation';
-import AllCompany from '../Company/AllCompany';
+import AllCompany from '../AllAppsCompany/AllAppsCompany';
+import RoutesError from './RoutesError';
 import AppDetails from '../AppDetails/AppDetails';
+
 
 export const router = createBrowserRouter([
     {
         path:'/',
         element: <Root/>,
+        errorElement:<RoutesError/>,
       children:[
         {
             index:true, 
             path:"/",
-            loader : ()=>fetch("company.json"),
+            loader : ()=>fetch("allApps.json"),
             element: <Home/>
         },
         {
             path:"/apps",
+            loader: ()=> fetch("allApps.json"),
             Component: Apps
         },
         {
@@ -32,8 +36,8 @@ export const router = createBrowserRouter([
         },
         {
             path:"/details/:id",
-            loader:()=>fetch("company.json"),
-            Component: AppDetails
+            loader:()=>fetch("allApps.json"),
+            element: <AppDetails/>
         }
       ]
     }

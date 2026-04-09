@@ -1,0 +1,362 @@
+[
+  {
+    "id": 1,
+    "title": "VS Code Mobile",
+    "companyName": "Microsoft",
+    "image": "https://img.icons8.com/color/512/visual-studio-code-2019.png",
+    "description": "Visual Studio Code Mobile brings the world's most powerful and beloved code editor to your pocket. Designed specifically for developers who need to stay productive on the go, this mobile version retains the core essence of the desktop experience while optimizing for touch interfaces. It features an advanced IntelliSense engine that provides smart completions based on variable types, function definitions, and imported modules. With built-in Git support, you can commit, pull, and push code directly to GitHub or Azure DevOps from anywhere. The integrated terminal allows you to run scripts and debug applications in real-time. Whether you are quickly fixing a critical bug during your commute or reviewing a pull request at a café, VS Code Mobile ensures you have access to your entire development environment. It supports a vast array of programming languages including JavaScript, Python, C++, and more, with the ability to install essential extensions to customize your workflow. Experience seamless synchronization across all your devices, ensuring your settings and code snippets are always with you. It is not just a text editor; it is a full-fledged IDE reimagined for the modern, mobile developer.",
+    "size": 85,
+    "reviews": 12500,
+    "ratingAvg": 4.8,
+    "downloads": 1000000,
+    "ratings": [
+      { "name": "1 star", "count": 200 },
+      { "name": "2 star", "count": 300 },
+      { "name": "3 star", "count": 1000 },
+      { "name": "4 star", "count": 3000 },
+      { "name": "5 star", "count": 8000 }
+    ]
+  },
+  {
+    "id": 2,
+    "title": "GitHub Mobile",
+    "companyName": "GitHub",
+    "image": "https://img.icons8.com/fluent/512/github.png",
+    "description": "GitHub Mobile is the ultimate companion for developers, keeping you connected to your projects and your team no matter where you are. This app simplifies the complex workflows of software development into a streamlined mobile interface. Stay updated with a personalized notification feed that lets you filter through mentions, reviews, and assignments efficiently. The pull request management system allows you to review code changes, leave comments, and even merge PRs with a single tap. If you encounter an issue, you can create, track, and manage it directly within the app, ensuring that no task falls through the cracks. GitHub Mobile also makes it easy to explore new repositories and follow trending developers in the community. Security is a top priority, and the app includes features like two-factor authentication to keep your code safe. Whether you're a student working on your first project or a seasoned professional managing massive enterprise repositories, GitHub Mobile empowers you to take action on your work without being tied to a desk. It bridges the gap between thought and execution, allowing the collaborative spirit of open source to flourish anywhere in the world.",
+    "size": 42,
+    "reviews": 45000,
+    "ratingAvg": 4.7,
+    "downloads": 5000000,
+    "ratings": [
+      { "name": "1 star", "count": 500 },
+      { "name": "2 star", "count": 800 },
+      { "name": "3 star", "count": 4200 },
+      { "name": "4 star", "count": 12000 },
+      { "name": "5 star", "count": 27500 }
+    ]
+  },
+  {
+    "id": 3,
+    "title": "Slack",
+    "companyName": "Slack Technologies",
+    "image": "https://img.icons8.com/color/512/slack-new.png",
+    "description": "Slack is more than just a messaging app; it’s a digital headquarters where teams come together to collaborate, communicate, and innovate. By organizing conversations into channels, Slack ensures that everyone has access to the right information at the right time. Whether you’re working on a small project or part of a global corporation, Slack scales to meet your needs. The mobile app offers real-time messaging, file sharing, and voice/video calls, keeping you in sync with your colleagues even when you're away from your office. Integration is at the heart of Slack; you can connect it with tools like Google Drive, Trello, and Zoom to centralize your workflow. The powerful search functionality allows you to find past conversations and shared documents in seconds, making knowledge management effortless. With customizable notifications, you can focus on what matters most while muting the noise. Slack’s secure environment supports data encryption and enterprise-grade security, giving you peace of mind. Transform the way your team works by replacing endless email threads with efficient, transparent, and fun communication. It’s the place where work happens, fostering a culture of openness and productivity for teams of all sizes.",
+    "size": 68,
+    "reviews": 89000,
+    "ratingAvg": 4.5,
+    "downloads": 10000000,
+    "ratings": [
+      { "name": "1 star", "count": 1200 },
+      { "name": "2 star", "count": 2300 },
+      { "name": "3 star", "count": 9500 },
+      { "name": "4 star", "count": 21000 },
+      { "name": "5 star", "count": 55000 }
+    ]
+  },
+  {
+    "id": 4,
+    "title": "Duolingo",
+    "companyName": "Duolingo Inc.",
+    "image": "https://img.icons8.com/color/512/duolingo-logo.png",
+    "description": "Duolingo has revolutionized the way the world learns languages, making education accessible, free, and incredibly fun. Using a gamified approach, the app turns language learning into an addictive experience where you earn points, level up, and compete with friends. Each lesson is bite-sized, focusing on reading, writing, listening, and speaking skills through interactive exercises. The AI-driven curriculum adapts to your individual learning style, providing personalized feedback and extra practice where you need it most. With over 40 languages available, including Spanish, French, German, and even fictional ones like High Valyrian, there’s something for everyone. Duolingo’s methodology is scientifically proven to be effective, helping users gain functional fluency in a surprisingly short amount of time. The app’s charming mascot, Duo the Owl, keeps you motivated with daily reminders and streaks. Whether you’re preparing for a trip abroad, enhancing your career prospects, or simply challenging your brain, Duolingo makes every minute count. Join a global community of millions of learners and discover that mastering a new language doesn't have to be a chore. It is the world's most popular way to learn, proving that with just ten minutes a day, anyone can become a polyglot.",
+    "size": 35,
+    "reviews": 2100000,
+    "ratingAvg": 4.9,
+    "downloads": 500000000,
+    "ratings": [
+      { "name": "1 star", "count": 15000 },
+      { "name": "2 star", "count": 25000 },
+      { "name": "3 star", "count": 110000 },
+      { "name": "4 star", "count": 450000 },
+      { "name": "5 star", "count": 1500000 }
+    ]
+  },
+  {
+    "id": 5,
+    "title": "Spotify",
+    "companyName": "Spotify AB",
+    "image": "https://img.icons8.com/color/512/spotify--v1.png",
+    "description": "Spotify is the ultimate gateway to a universe of audio, offering millions of songs, podcasts, and audiobooks at your fingertips. It has completely transformed the music industry by providing a personalized listening experience that adapts to your mood and taste. With features like 'Discover Weekly' and 'Daily Mixes,' Spotify uses advanced algorithms to introduce you to your next favorite artist. The mobile app allows you to create and share playlists with friends, follow your favorite creators, and download music for offline listening. Beyond music, Spotify is a leading platform for podcasts, hosting everything from true crime and comedy to educational series and deep-dive interviews. The 'Spotify Connect' feature lets you seamlessly transition your audio from your phone to your smart speakers, car, or TV. For artists, it provides a powerful platform to reach global audiences and connect with fans. Whether you're working out, studying, or just relaxing, Spotify provides the perfect soundtrack for every moment of your life. High-quality audio streaming ensures that you hear every detail of the production. Dive into a world where audio knows no bounds and discover why Spotify remains the world's most popular audio streaming service.",
+    "size": 55,
+    "reviews": 28000000,
+    "ratingAvg": 4.6,
+    "downloads": 1000000000,
+    "ratings": [
+      { "name": "1 star", "count": 800000 },
+      { "name": "2 star", "count": 1200000 },
+      { "name": "3 star", "count": 3500000 },
+      { "name": "4 star", "count": 7500000 },
+      { "name": "5 star", "count": 15000000 }
+    ]
+  },
+  {
+    "id": 6,
+    "title": "Notion",
+    "companyName": "Notion Labs Inc.",
+    "image": "https://img.icons8.com/color/512/notion.png",
+    "description": "Notion is the all-in-one workspace that eliminates the need for multiple productivity tools by combining notes, tasks, databases, and wikis into a single, highly customizable platform. It is designed to be a 'LEGO kit' for your life and work, allowing you to build the exact system you need. Whether you're a student organizing a thesis, a freelancer managing clients, or a startup building a company wiki, Notion provides the flexibility to adapt. Its block-based architecture means you can easily move text, images, and complex tables around with a drag-and-drop interface. The mobile app ensures that your entire workspace is synced and accessible wherever you go. Collaborate with teammates in real-time, leave comments, and assign tasks to keep projects moving forward. Notion’s powerful database features allow you to create custom views like boards, calendars, and galleries, giving you unique perspectives on your data. With thousands of community-made templates, you never have to start from a blank page. It’s a tool that grows with you, helping you declutter your digital life and focus on what truly matters. Experience a new level of organization and clarity with a workspace that is as unique as you are.",
+    "size": 28,
+    "reviews": 32000,
+    "ratingAvg": 4.4,
+    "downloads": 10000000,
+    "ratings": [
+      { "name": "1 star", "count": 1000 },
+      { "name": "2 star", "count": 1500 },
+      { "name": "3 star", "count": 4500 },
+      { "name": "4 star", "count": 8000 },
+      { "name": "5 star", "count": 17000 }
+    ]
+  },
+  {
+    "id": 7,
+    "title": "Pinterest",
+    "companyName": "Pinterest Inc.",
+    "image": "https://img.icons8.com/color/512/pinterest--v1.png",
+    "description": "Pinterest is a visual discovery engine designed to help you find inspiration for every part of your life, from home decor and fashion to recipes and travel destinations. Unlike traditional social media, Pinterest focuses on the future—helping you plan your next project or dream. Users 'pin' images and videos to organized boards, creating a digital scrapbook of ideas. The app’s powerful recommendation engine learns your preferences and surfaces content that sparks your creativity. Whether you're planning a wedding, looking for a new workout routine, or seeking DIY craft ideas, Pinterest is a goldmine of visual information. It’s a place to explore without the pressure of likes or social validation. For creators and businesses, it serves as a massive platform to share products and tutorials with a highly engaged audience. The 'Lens' feature allows you to take a photo of something in the real world and find similar items online. Pinterest encourages you to step away from the screen and try something new, making it a unique bridge between digital inspiration and real-life action. Discover a world of possibilities and start building the life you love, one pin at a time. It’s your personal catalog of ideas that never stops growing.",
+    "size": 48,
+    "reviews": 9500000,
+    "ratingAvg": 4.8,
+    "downloads": 500000000,
+    "ratings": [
+      { "name": "1 star", "count": 120000 },
+      { "name": "2 star", "count": 180000 },
+      { "name": "3 star", "count": 700000 },
+      { "name": "4 star", "count": 2500000 },
+      { "name": "5 star", "count": 6000000 }
+    ]
+  },
+  {
+    "id": 8,
+    "title": "Zoom",
+    "companyName": "Zoom Video",
+    "image": "https://img.icons8.com/color/512/zoom.png",
+    "description": "Zoom has become the global standard for video communication, bridging distances and bringing people together for work, education, and social connection. Known for its exceptional reliability and ease of use, Zoom offers high-definition video and crystal-clear audio even in low-bandwidth environments. The mobile app allows you to join or host meetings from anywhere, with features like screen sharing, real-time chat, and virtual backgrounds. Whether it's a one-on-one catch-up, a classroom lecture, or a massive corporate webinar, Zoom scales effortlessly. Interactive features like breakout rooms, polls, and hand-raising ensure that meetings are engaging and productive. The app also includes a comprehensive phone system and team chat functionality, making it a versatile tool for modern business communication. Security remains a core focus, with end-to-end encryption and robust meeting controls to keep your conversations private. Zoom's integration with calendar apps like Google and Outlook makes scheduling a breeze. In a world where remote and hybrid work is the new norm, Zoom provides the essential infrastructure to stay connected and collaborative. It's not just a tool for meetings; it's a platform that enables human connection across the globe, ensuring that no matter where you are, you're only one click away from your team.",
+    "size": 62,
+    "reviews": 3500000,
+    "ratingAvg": 4.3,
+    "downloads": 500000000,
+    "ratings": [
+      { "name": "1 star", "count": 250000 },
+      { "name": "2 star", "count": 300000 },
+      { "name": "3 star", "count": 450000 },
+      { "name": "4 star", "count": 1000000 },
+      { "name": "5 star", "count": 1500000 }
+    ]
+  },
+  {
+    "id": 9,
+    "title": "Canva",
+    "companyName": "Canva Pty Ltd",
+    "image": "https://img.icons8.com/color/512/canva.png",
+    "description": "Canva makes design amazingly simple and fun for everyone, regardless of their artistic background. With a massive library of templates, fonts, and stock images, you can create professional-looking social media posts, presentations, and posters in minutes. The mobile app is a powerhouse of creativity, allowing you to edit photos, add text animations, and collaborate on designs in real-time. Whether you are a small business owner looking to boost your brand or a student working on a school project, Canva provides the tools you need to stand out. Its intuitive drag-and-drop interface is perfectly optimized for mobile devices, making it easy to design on the fly. You can also print your designs directly from the app or share them instantly across various social platforms. Canva’s AI-powered tools like 'Magic Edit' and 'Background Remover' take the heavy lifting out of design, allowing you to focus on your vision. Join millions of users who rely on Canva as their go-to design suite and discover how easy it is to bring your ideas to life.",
+    "size": 52,
+    "reviews": 8500000,
+    "ratingAvg": 4.8,
+    "downloads": 100000000,
+    "ratings": [
+      { "name": "1 star", "count": 150000 },
+      { "name": "2 star", "count": 200000 },
+      { "name": "3 star", "count": 650000 },
+      { "name": "4 star", "count": 1500000 },
+      { "name": "5 star", "count": 6000000 }
+    ]
+  },
+  {
+    "id": 10,
+    "title": "Airbnb",
+    "companyName": "Airbnb Inc.",
+    "image": "https://img.icons8.com/color/512/airbnb.png",
+    "description": "Airbnb opens up a world of unique travel experiences, allowing you to book stays and activities hosted by locals around the globe. From cozy apartments in the heart of Paris to secluded treehouses in the forest, Airbnb offers accommodations that tell a story. The app makes it easy to search for rentals based on price, location, and specific amenities like pools or pet-friendly environments. Beyond just a place to sleep, Airbnb Experiences let you dive into local cultures with guided tours, cooking classes, and outdoor adventures. The secure messaging system allows you to communicate directly with your host, ensuring a smooth check-in and local tips for your stay. For hosts, the app provides a powerful platform to manage listings, track earnings, and welcome travelers to their community. Whether you are planning a solo weekend getaway or a large family reunion, Airbnb helps you find the perfect space to feel at home anywhere in the world. Experience travel like never before by staying in spaces that are as unique as your journey.",
+    "size": 75,
+    "reviews": 1200000,
+    "ratingAvg": 4.6,
+    "downloads": 100000000,
+    "ratings": [
+      { "name": "1 star", "count": 80000 },
+      { "name": "2 star", "count": 100000 },
+      { "name": "3 star", "count": 120000 },
+      { "name": "4 star", "count": 300000 },
+      { "name": "5 star", "count": 600000 }
+    ]
+  },
+  {
+    "id": 11,
+    "title": "Netflix",
+    "companyName": "Netflix Inc.",
+    "image": "https://img.icons8.com/color/512/netflix.png",
+    "description": "Netflix is the world's leading subscription service for watching TV episodes and movies on your favorite device. This mobile application delivers the best experience anywhere, anytime, allowing you to stream thousands of titles including award-winning series, documentaries, and feature films. As a member, you get access to personalized recommendations that help you discover content you'll love. The app also supports offline downloads, so you can watch your favorite shows even without an internet connection. Netflix is constantly adding new content, ensuring there is always something fresh to watch. With a dedicated kids' section featuring family-friendly content, it offers entertainment for all ages. The sleek interface and advanced streaming technology ensure a high-quality viewing experience, adjusting to your connection speed automatically. Whether you're commuting or relaxing at home, Netflix brings the cinema experience directly to your screen. Join millions of subscribers and dive into the world's most talked-about stories.",
+    "size": 45,
+    "reviews": 15000000,
+    "ratingAvg": 4.4,
+    "downloads": 1000000000,
+    "ratings": [
+      { "name": "1 star", "count": 1200000 },
+      { "name": "2 star", "count": 800000 },
+      { "name": "3 star", "count": 2000000 },
+      { "name": "4 star", "count": 4000000 },
+      { "name": "5 star", "count": 7000000 }
+    ]
+  },
+  {
+    "id": 12,
+    "title": "Tinder",
+    "companyName": "Match Group",
+    "image": "https://img.icons8.com/color/512/tinder.png",
+    "description": "Tinder is the world’s most popular app for meeting new people, having revolutionized the dating scene with its iconic swipe-right feature. Whether you are looking for love, a casual date, or just to expand your social circle, Tinder connects you with people nearby who share your interests. The app’s simple interface allows you to view profiles, read bios, and check out photos before deciding to match. Once both parties swipe right, you can start a conversation through the secure in-app chat. Tinder Passport lets you connect with people in different cities, while features like 'Top Picks' highlight potential matches tailored to you. Safety is a priority, with photo verification and reporting tools to ensure a respectful community. With millions of matches made every day, Tinder is the place to spark new connections and explore the possibilities of meeting someone special. Join the global community and find out who is waiting to meet you.",
+    "size": 38,
+    "reviews": 4800000,
+    "ratingAvg": 3.9,
+    "downloads": 100000000,
+    "ratings": [
+      { "name": "1 star", "count": 1200000 },
+      { "name": "2 star", "count": 500000 },
+      { "name": "3 star", "count": 800000 },
+      { "name": "4 star", "count": 1000000 },
+      { "name": "5 star", "count": 1300000 }
+    ]
+  },
+  {
+    "id": 13,
+    "title": "LinkedIn",
+    "companyName": "LinkedIn Corp.",
+    "image": "https://img.icons8.com/color/512/linkedin.png",
+    "description": "LinkedIn is the world's largest professional network, designed to help you build your career, connect with industry leaders, and find your next job opportunity. The mobile app allows you to keep your professional profile updated, share insights through posts, and engage with your network on the go. You can search for jobs, set up alerts for specific roles, and apply with just a few taps. LinkedIn Learning provides access to thousands of courses to help you gain new skills and stay competitive in your field. It is also a powerful tool for businesses to find talent and for professionals to showcase their achievements. Whether you are a student looking for an internship or a senior executive expanding your influence, LinkedIn is the essential platform for professional growth. Stay informed with industry news and join groups that matter to you. Build your brand and unlock new possibilities with LinkedIn.",
+    "size": 58,
+    "reviews": 2500000,
+    "ratingAvg": 4.2,
+    "downloads": 1000000000,
+    "ratings": [
+      { "name": "1 star", "count": 300000 },
+      { "name": "2 star", "count": 200000 },
+      { "name": "3 star", "count": 400000 },
+      { "name": "4 star", "count": 600000 },
+      { "name": "5 star", "count": 1000000 }
+    ]
+  },
+  {
+    "id": 14,
+    "title": "Shazam",
+    "companyName": "Apple Inc.",
+    "image": "https://img.icons8.com/color/512/shazam.png",
+    "description": "Shazam is a magical music identification app that can tell you the name of any song playing around you in seconds. Simply tap the Shazam button, and the app uses your microphone to analyze the audio and find a match in its database of millions of tracks. Once identified, you can listen to the song on Spotify or Apple Music, read lyrics, and watch the official video. The app also keeps a history of all your 'Shazams' so you never lose a discovery. Beyond just identifying music, Shazam lets you explore charts to see what’s trending in your city or across the globe. With 'Auto Shazam,' the app can continue identifying music even when you're not actively using it. It is a must-have for music lovers who are always discovering new tunes in cafes, movies, or on the radio. Experience the wonder of music discovery with Shazam.",
+    "size": 22,
+    "reviews": 6000000,
+    "ratingAvg": 4.8,
+    "downloads": 500000000,
+    "ratings": [
+      { "name": "1 star", "count": 100000 },
+      { "name": "2 star", "count": 150000 },
+      { "name": "3 star", "count": 400000 },
+      { "name": "4 star", "count": 1350000 },
+      { "name": "5 star", "count": 4000000 }
+    ]
+  },
+  {
+    "id": 15,
+    "title": "Adobe Lightroom",
+    "companyName": "Adobe Inc.",
+    "image": "https://img.icons8.com/color/512/adobe-lightroom.png",
+    "description": "Adobe Lightroom is a powerful, intuitive photo editor and camera app that empowers you to capture and edit stunning images. It offers professional-grade tools like sliders for light and color, photo filters, and presets that simplify complex editing. Whether you are a beginner or a pro, Lightroom’s mobile app gives you the flexibility to transform your photos with just a few taps. The built-in professional camera mode lets you shoot in RAW format for maximum control. You can also use the 'Healing Brush' to remove unwanted objects and 'Selective Adjustments' for precision editing. Lightroom’s cloud storage ensures that your edits are synced across all your devices, so you can start a project on your phone and finish it on your desktop. Organize your photos with AI-powered tagging and share your best work directly to social media. Unlock your creative potential and make your photos stand out with Adobe Lightroom.",
+    "size": 92,
+    "reviews": 1100000,
+    "ratingAvg": 4.7,
+    "downloads": 100000000,
+    "ratings": [
+      { "name": "1 star", "count": 40000 },
+      { "name": "2 star", "count": 30000 },
+      { "name": "3 star", "count": 80000 },
+      { "name": "4 star", "count": 250000 },
+      { "name": "5 star", "count": 700000 }
+    ]
+  },
+  {
+    "id": 16,
+    "title": "Telegram",
+    "companyName": "Telegram FZ-LLC",
+    "image": "https://img.icons8.com/color/512/telegram-app.png",
+    "description": "Telegram is a cloud-based instant messaging service that focuses on speed, security, and privacy. Unlike other apps, Telegram is distributed, ensuring that your messages are delivered faster than on any other platform. It supports large group chats with up to 200,000 members and allows you to share files of any type up to 2GB each. The 'Secret Chat' feature offers end-to-end encryption and self-destructing messages for maximum confidentiality. Telegram’s API is open, allowing developers to create powerful bots and integrate with other services. The app is completely free and ad-free, with a commitment to user data protection. You can access your messages from all your devices simultaneously, making it a truly multi-platform experience. With customizable themes and folders, you can organize your chats exactly how you like. Join over 700 million users who trust Telegram for their daily communication.",
+    "size": 40,
+    "reviews": 12000000,
+    "ratingAvg": 4.5,
+    "downloads": 1000000000,
+    "ratings": [
+      { "name": "1 star", "count": 800000 },
+      { "name": "2 star", "count": 600000 },
+      { "name": "3 star", "count": 1100000 },
+      { "name": "4 star", "count": 2500000 },
+      { "name": "5 star", "count": 7000000 }
+    ]
+  },
+  {
+    "id": 17,
+    "title": "Uber",
+    "companyName": "Uber Technologies",
+    "image": "https://img.icons8.com/color/512/uber.png",
+    "description": "Uber is the world's leading ride-hailing app, providing a convenient and reliable way to get from point A to point B. With just a few taps, you can request a ride and track your driver's arrival in real-time. Uber offers various ride options to suit your needs, from budget-friendly UberX to premium Uber Black for a more luxurious experience. The app’s upfront pricing ensures you know the cost before you commit. Safety is a top priority, with features like GPS tracking, emergency assistance, and driver background checks. You can also share your trip status with friends and family for added peace of mind. Uber is available in thousands of cities worldwide, making it your go-to transportation solution whether you're at home or traveling. Beyond rides, Uber also offers food delivery through Uber Eats, integrating your urban lifestyle into one seamless app. Move around your city with ease and confidence using Uber.",
+    "size": 65,
+    "reviews": 9000000,
+    "ratingAvg": 4.4,
+    "downloads": 500000000,
+    "ratings": [
+      { "name": "1 star", "count": 1000000 },
+      { "name": "2 star", "count": 500000 },
+      { "name": "3 star", "count": 1000000 },
+      { "name": "4 star", "count": 2500000 },
+      { "name": "5 star", "count": 4000000 }
+    ]
+  },
+  {
+    "id": 18,
+    "title": "Reddit",
+    "companyName": "Reddit Inc.",
+    "image": "https://img.icons8.com/color/512/reddit.png",
+    "description": "Reddit is the 'front page of the internet,' a massive collection of communities where people can dive into their interests, hobbies, and passions. From breaking news and sports to niche hobbies and memes, there is a 'subreddit' for everything. The mobile app allows you to browse your favorite communities, upvote content you love, and join discussions with millions of users. It is a place where you can find authentic advice, hilarious stories, and deep dives into almost any topic. The anonymity of Reddit fosters a unique environment for open and honest communication. You can customize your home feed to show only the subreddits you care about and participate in 'Ask Me Anything' (AMA) sessions with celebrities and experts. Whether you want to learn a new skill or just pass the time with some entertainment, Reddit is the ultimate destination for internet culture. Join the conversation and discover the power of community.",
+    "size": 32,
+    "reviews": 2800000,
+    "ratingAvg": 4.1,
+    "downloads": 100000000,
+    "ratings": [
+      { "name": "1 star", "count": 400000 },
+      { "name": "2 star", "count": 200000 },
+      { "name": "3 star", "count": 400000 },
+      { "name": "4 star", "count": 800000 },
+      { "name": "5 star", "count": 1000000 }
+    ]
+  },
+  {
+    "id": 19,
+    "title": "Discord",
+    "companyName": "Discord Inc.",
+    "image": "https://img.icons8.com/color/512/discord-logo.png",
+    "description": "Discord is the easiest way to talk over voice, video, and text. Talk, chat, hang out, and stay close with your friends and communities. Whether you're part of a school club, a gaming group, a worldwide art community, or just a handful of friends that want to spend time together, Discord makes it easy to talk every day and hang out more often. Organize your servers into topic-based channels where you can collaborate, share, and just talk about your day without clogging up a group chat. Jump into a voice channel when you’re free—friends in your server can see you’re around and instantly pop in to talk without having to call. You can even share your screen or watch others stream their games or creative work. Discord’s mobile app ensures you stay connected even when you’re away from your PC. Custom emojis, moderation tools, and rich integrations make Discord a powerful platform for building and managing online communities. Join the place where you belong.",
+    "size": 60,
+    "reviews": 5500000,
+    "ratingAvg": 4.6,
+    "downloads": 100000000,
+    "ratings": [
+      { "name": "1 star", "count": 300000 },
+      { "name": "2 star", "count": 200000 },
+      { "name": "3 star", "count": 500000 },
+      { "name": "4 star", "count": 1500000 },
+      { "name": "5 star", "count": 3000000 }
+    ]
+  },
+  {
+    "id": 20,
+    "title": "Microsoft Teams",
+    "companyName": "Microsoft",
+    "image": "https://img.icons8.com/color/512/microsoft-teams.png",
+    "description": "Microsoft Teams is your hub for teamwork in Office 365. All your team conversations, files, meetings, and apps live together in a single shared workspace, and you can take it with you on your favorite mobile device. Whether you’re sprinting towards a deadline or sharing your next big idea, Teams can help you achieve more. Securely connect with colleagues through high-quality video meetings, instant messaging, and voice calls. The app’s deep integration with Word, Excel, and PowerPoint allows you to co-author documents in real-time. Use channels to organize your work by project, topic, or department. Teams also supports third-party app integrations to streamline your workflow. With enterprise-grade security and compliance, you can trust Teams to keep your data safe. It is the essential tool for modern business, education, and any collaborative effort. Stay organized, stay connected, and move your projects forward with Microsoft Teams.",
+    "size": 72,
+    "reviews": 4000000,
+    "ratingAvg": 4.4,
+    "downloads": 500000000,
+    "ratings": [
+      { "name": "1 star", "count": 400000 },
+      { "name": "2 star", "count": 300000 },
+      { "name": "3 star", "count": 600000 },
+      { "name": "4 star", "count": 1200000 },
+      { "name": "5 star", "count": 1500000 }
+    ]
+  }
+]

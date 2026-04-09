@@ -3,7 +3,7 @@ import { NavLink } from 'react-router';
 import "./header.css"
 import logo from "../../../Mission-Restart-A3/assets/logo.png"
 import Banner from '../Banner/Banner';
-import AllCompany from '../../Pages/Company/AllCompany';
+import AllCompany from '../../Pages/AllAppsCompany/AllAppsCompany';
 
 
 const Header = () => {
